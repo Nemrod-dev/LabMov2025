@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">MiPrimeraApp</string>
+    <string name="hello_world">¡Hola, Mundo!</string>
+    <string name="change_text">Cambiar Texto</string>
+    <string name="changed_text">¡El texto ha cambiado!</string>
+
+    <!-- App strings -->
+    <string name="enter_name">Ingrese nombre</string>
+    <string name="product_saved">Producto guardado</string>
+    <string name="error_saving">Error al guardar</string>
+    <string name="hint_name">Nombre</string>
+    <string name="hint_sku">SKU</string>
+    <string name="hint_price">Precio</string>
+    <string name="hint_stock">Stock</string>
+    <string name="save">Guardar</string>
+    <string name="add">Agregar</string>
+    <string name="products">Productos</string>
+    <string name="settings">Ajustes</string>
+    <string name="currency_symbol">C$</string>
+    <string name="enter_exchange_rate">Ingrese tipo de cambio (USD -> C$)</string>
+    <string name="exchange_rate_saved">Tipo de cambio guardado</string>
+</resources>
